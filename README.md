@@ -82,8 +82,6 @@ Everything profiled for SAP Concur is published on APIs.io rather than in this r
 - [SAP Concur User Provisioning API](https://apis.io/apis/concur/user-provisioning-api/) — SCIM 2.0-compliant API for provisioning and managing Concur user accounts, roles, and profile information with support for bulk operations.
 - [SAP Concur Events API](https://apis.io/apis/concur/events-api/) — Event subscription API enabling applications to receive real-time notifications when events occur in Concur such as expense report submissions, approvals,…
 - [SAP Concur Lists API](https://apis.io/apis/concur/lists-api/) — REST API for managing custom lists and list items used in expense forms, travel policies, and invoice configurations for dropdown and lookup fields.
-- [SAP Concur Expense Reports API](https://apis.io/apis/concur/concur-expense-reports-api/) — Manage expense reports
-- [SAP Concur Expenses API](https://apis.io/apis/concur/concur-expenses-api/) — Manage individual expense entries
 - [Concur User Provisioning API](https://apis.io/apis/concur/concur-user-provisioning-api/) — Manages user accounts and profiles, including creating, updating, and retrieving user information. Supports provisioning across Identity, Spend, and Travel…
 - [Concur Receipt API](https://apis.io/apis/concur/concur-receipt-api/) — Allows for the submission and management of digital receipts within Concur Expense.
 - [Concur Budget API](https://apis.io/apis/concur/concur-budget-api/) — Exposes budget and fiscal year data, enabling partners and clients to read and manage fiscal years, budget categories, budget items, budget tracking fields,…
@@ -115,7 +113,6 @@ Everything profiled for SAP Concur is published on APIs.io rather than in this r
 - [Expense Group Configuration API](https://apis.io/apis/concur/expense-group-configuration-api/) — Retrieve expense group configurations including expense types, expense policies, payment types, and workflow settings. Used to dynamically configure expense…
 - [Expense Allocations API](https://apis.io/apis/concur/expense-allocations-api/) — Manage allocation of expenses across multiple cost centers, projects, departments, or GL accounts. Supports percentage-based and amount-based allocation…
 - [Payment Batch v1 API](https://apis.io/apis/concur/payment-batch-v1-api/) — Retrieve and manage payment batches for processed expense reports ready for reimbursement. Provides visibility into batch payment status, amounts, and payee…
-- [SAP Concur Allocations API](https://apis.io/apis/concur/concur-allocations-api/) — Operations for retrieving and updating expense allocations, which distribute expense amounts across cost centers or accounts.
 - [SAP Concur Comments API](https://apis.io/apis/concur/concur-comments-api/) — Operations for creating, retrieving, updating, and deleting comments at the report header or individual expense level.
 - [SAP Concur Expense Entries API](https://apis.io/apis/concur/concur-expense-entries-api/) — Manage individual expense line items within expense reports including itemizations, attendees, and custom fields.
 - [SAP Concur Group Configurations API](https://apis.io/apis/concur/concur-group-configurations-api/) — Retrieve expense group policy configurations including expense types, payment types, and workflow settings.
@@ -124,6 +121,9 @@ Everything profiled for SAP Concur is published on APIs.io rather than in this r
 - [SAP Concur Receipt Images API](https://apis.io/apis/concur/concur-receipt-images-api/) — Upload and retrieve receipt images associated with expense entries. Supports PNG, JPG, PDF, and TIFF image formats.
 - [SAP Concur Reports API](https://apis.io/apis/concur/concur-reports-api/) — Operations for creating, retrieving, updating, and deleting expense reports, as well as retrieving reports pending approval.
 - [SAP Concur Workflows API](https://apis.io/apis/concur/concur-workflows-api/) — Operations for submitting, approving, recalling, and sending back expense reports through the approval workflow.
+- [SAP Concur Allocations API](https://apis.io/apis/concur/concur-allocations-api/) — Operations for retrieving and updating expense allocations, which distribute expense amounts across cost centers or accounts.
+- [SAP Concur Expense Reports API](https://apis.io/apis/concur/concur-expense-reports-api/) — Create, read, update, and submit expense reports. Manage the full report lifecycle from draft through approval and reimbursement.
+- [SAP Concur Expenses API](https://apis.io/apis/concur/concur-expenses-api/) — Operations for retrieving, updating, and deleting expense entries (line items) on a report, and retrieving itemizations.
 
 ### Published properties
 
@@ -133,29 +133,40 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Concur Agentic Access](https://apis.io/agentic-access/concur/concur-agentic-access/)
+- [SAP Concur Agentic Access](https://apis.io/agentic-access/concur/concur-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
 - [Expense](https://apis.io/schemas/concur/concur-expense/)
 - [Expense](https://apis.io/schemas/concur/concur-expense-api-expense/)
 - [ExpenseReport](https://apis.io/schemas/concur/concur-expense-api-expense-report/)
+- [ExpenseCreate](https://apis.io/schemas/concur/concur-expense-create/)
+- [ExpenseDetail](https://apis.io/schemas/concur/concur-expense-detail/)
+- [ExpenseReport](https://apis.io/schemas/concur/concur-expense-report/)
+- [ExpenseReport_2](https://apis.io/schemas/concur/concur-expense-report-2/)
+- [ExpenseReportCollection_2](https://apis.io/schemas/concur/concur-expense-report-collection-2/)
+- [ExpenseReportCreate](https://apis.io/schemas/concur/concur-expense-report-create/)
+- [ExpenseReportCreate_2](https://apis.io/schemas/concur/concur-expense-report-create-2/)
+- [ExpenseReportUpdate](https://apis.io/schemas/concur/concur-expense-report-update/)
+- [ExpenseSummary](https://apis.io/schemas/concur/concur-expense-summary/)
 - [ExpenseCollection](https://apis.io/schemas/concur/concur-expensecollection/)
 - [ExpenseCreate](https://apis.io/schemas/concur/concur-expensecreate/)
 - [ExpenseReport](https://apis.io/schemas/concur/concur-expensereport/)
 - [ExpenseReportCollection](https://apis.io/schemas/concur/concur-expensereportcollection/)
 - [ExpenseReportCreate](https://apis.io/schemas/concur/concur-expensereportcreate/)
+- [FormField](https://apis.io/schemas/concur/concur-form-field/)
+- [UpdateSubmittedExpense](https://apis.io/schemas/concur/concur-update-submitted-expense/)
 - [SAP Concur Expense Report Schema](https://apis.io/schemas/concur/sap-concur-expense-report/)
 
 #### JSON Structure (3)
 
 Data models expressed in JSON Structure.
 
-- [Concur Expense Api Expense Report Structure](https://apis.io/json-structure/concur/concur-expense-api-expense-report-structure/)
-- [Concur Expense Api Expense Structure](https://apis.io/json-structure/concur/concur-expense-api-expense-structure/)
-- [Concur Structure](https://apis.io/json-structure/concur/concur-structure/)
+- [SAP Concur Expense Api Expense Report Structure](https://apis.io/json-structure/concur/concur-expense-api-expense-report-structure/)
+- [SAP Concur Expense Api Expense Structure](https://apis.io/json-structure/concur/concur-expense-api-expense-structure/)
+- [SAP Concur Structure](https://apis.io/json-structure/concur/concur-structure/)
 
 #### JSON-LD (2)
 
@@ -174,10 +185,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Concur Createexpensereport Example](https://apis.io/examples/concur/concur-createexpensereport-example/)
-- [Concur Expense Api Expense Example](https://apis.io/examples/concur/concur-expense-api-expense-example/)
-- [Concur Expense Api Expense Report Example](https://apis.io/examples/concur/concur-expense-api-expense-report-example/)
-- [Concur Getexpensereports Example](https://apis.io/examples/concur/concur-getexpensereports-example/)
+- [SAP Concur Createexpensereport Example](https://apis.io/examples/concur/concur-createexpensereport-example/)
+- [SAP Concur Expense Api Expense Example](https://apis.io/examples/concur/concur-expense-api-expense-example/)
+- [SAP Concur Expense Api Expense Report Example](https://apis.io/examples/concur/concur-expense-api-expense-report-example/)
+- [SAP Concur Getexpensereports Example](https://apis.io/examples/concur/concur-getexpensereports-example/)
 
 #### Collections (4)
 
@@ -188,38 +199,61 @@ Postman and Open Collection request collections.
 - [SAP Concur Expense Expense Reports API](https://apis.io/collections/concur/postman-concur-expense-reports-api/)
 - [SAP Concur Expense Expense Reports Expenses API](https://apis.io/collections/concur/postman-concur-expenses-api/)
 
-#### Governance rules (2)
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SAP Concur Allocations Api Phrasing Overlay](https://apis.io/overlays/concur/concur-allocations-api-phrasing-overlay/)
+- [SAP Concur Comments Api Phrasing Overlay](https://apis.io/overlays/concur/concur-comments-api-phrasing-overlay/)
+- [SAP Concur Expense Entries Api Phrasing Overlay](https://apis.io/overlays/concur/concur-expense-entries-api-phrasing-overlay/)
+- [SAP Concur Expense Reports Api Phrasing Overlay](https://apis.io/overlays/concur/concur-expense-reports-api-phrasing-overlay/)
+- [SAP Concur Expenses Api Phrasing Overlay](https://apis.io/overlays/concur/concur-expenses-api-phrasing-overlay/)
+- [SAP Concur Group Configurations Api Phrasing Overlay](https://apis.io/overlays/concur/concur-group-configurations-api-phrasing-overlay/)
+- [SAP Concur Payment Batches Api Phrasing Overlay](https://apis.io/overlays/concur/concur-payment-batches-api-phrasing-overlay/)
+- [SAP Concur Quick Expenses Api Phrasing Overlay](https://apis.io/overlays/concur/concur-quick-expenses-api-phrasing-overlay/)
+- [SAP Concur Receipt Images Api Phrasing Overlay](https://apis.io/overlays/concur/concur-receipt-images-api-phrasing-overlay/)
+- [SAP Concur Reports Api Phrasing Overlay](https://apis.io/overlays/concur/concur-reports-api-phrasing-overlay/)
+- [SAP Concur Workflows Api Phrasing Overlay](https://apis.io/overlays/concur/concur-workflows-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [SAP Concur — jsonschema rules](https://apis.io/rules/concur/concur-jsonschema-spectral-rules/)
+- [SAP Concur API Rules](https://apis.io/rules/concur/concur-rules/)
 - [SAP Concur API Rules](https://apis.io/rules/concur/concur-spectral-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Concur Authentication](https://apis.io/security/concur/concur-authentication/)
-- [Concur Domain Security](https://apis.io/security/concur/concur-domain-security/)
-- [Concur Vulnerability Disclosure](https://apis.io/security/concur/concur-vulnerability-disclosure/)
+- [SAP Concur Authentication](https://apis.io/security/concur/concur-authentication/)
+- [SAP Concur Domain Security](https://apis.io/security/concur/concur-domain-security/)
+- [SAP Concur Vulnerability Disclosure](https://apis.io/security/concur/concur-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [SAP Concur Scopes](https://apis.io/scopes/concur/concur-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Concur Plans Pricing](https://apis.io/plans/concur/concur-plans-pricing/)
+- [SAP Concur Plans Pricing](https://apis.io/plans/concur/concur-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Concur Rate Limits](https://apis.io/rate-limits/concur/concur-rate-limits/)
+- [SAP Concur Rate Limits](https://apis.io/rate-limits/concur/concur-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Concur Finops](https://apis.io/finops/concur/concur-finops/)
+- [SAP Concur Finops](https://apis.io/finops/concur/concur-finops/)
 
 ## Where to find this API
 
@@ -227,29 +261,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.concur.com/)
 - [Documentation](https://developer.concur.com/api-reference/)
-- [Getting started](https://developer.concur.com/api-reference/getting-started.html)
-- [Pricing](https://www.concur.com/en-us/pricing)
+- [Getting started](https://developer.concur.com/getting-started.html)
+- [Pricing](https://www.concur.com/about/pricing)
 - [Support](https://developer.concur.com/tools-support/support.html)
 - [Changelog](https://developer.concur.com/tools-support/release-notes/)
 - [Blog](https://www.concur.com/blog)
-- [Terms of service](https://www.concur.com/en-us/terms-of-use)
+- [Terms of service](https://developer.concur.com/terms-of-use-2026.html)
 - [Privacy policy](https://www.concur.com/en-us/privacy-policy)
-- [GitHub](https://github.com/SAP/concur-platform)
+- [GitHub](https://github.com/concur)
 
 ## API Evangelist rating
 
-**Kin Score 42.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 62.1 |
+| Contract quality | 72.8 |
 | Contract governance | 13.6 |
-| Operational transparency | 34.2 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 46.4 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 23.4** — agent-aware
+**Agent readiness 28.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -259,7 +293,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -274,6 +308,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
