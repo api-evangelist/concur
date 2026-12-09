@@ -135,10 +135,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [SAP Concur Agentic Access](https://apis.io/agentic-access/concur/concur-agentic-access/)
 
-#### JSON Schema (20)
+#### JSON Schema (23)
 
 The data models the API reads and writes.
 
+- [Allocation](https://apis.io/schemas/concur/concur-allocation/)
+- [AllocationCollection](https://apis.io/schemas/concur/concur-allocation-collection/)
 - [Expense](https://apis.io/schemas/concur/concur-expense/)
 - [Expense](https://apis.io/schemas/concur/concur-expense-api-expense/)
 - [ExpenseReport](https://apis.io/schemas/concur/concur-expense-api-expense-report/)
@@ -157,6 +159,7 @@ The data models the API reads and writes.
 - [ExpenseReportCollection](https://apis.io/schemas/concur/concur-expensereportcollection/)
 - [ExpenseReportCreate](https://apis.io/schemas/concur/concur-expensereportcreate/)
 - [FormField](https://apis.io/schemas/concur/concur-form-field/)
+- [UpdateAllocationRequest](https://apis.io/schemas/concur/concur-update-allocation-request/)
 - [UpdateSubmittedExpense](https://apis.io/schemas/concur/concur-update-submitted-expense/)
 - [SAP Concur Expense Report Schema](https://apis.io/schemas/concur/sap-concur-expense-report/)
 
